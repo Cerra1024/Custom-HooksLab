@@ -1,28 +1,99 @@
 main {
-  max-width: 900px;
+  max-width: 950px;
   margin: 0 auto;
-  padding: 2rem;
+  padding: 3rem 1.5rem;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #22223b;
+}
+
+main > p {
+  text-align: center;
+  color: #555;
+  margin-bottom: 2.5rem;
 }
 
 section {
-  background: white;
-  padding: 1.5rem;
+  background: #ffffff;
+  padding: 2rem;
   margin-bottom: 2rem;
-  border-radius: 12px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  border: 1px solid #eee;
+}
+
+h2 {
+  color: #4a4e69;
+  margin-top: 0;
+}
+
+h3 {
+  color: #22223b;
+}
+
+ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  background: #f2e9e4;
+  padding: 0.75rem;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 500;
 }
 
 button {
-  padding: 0.5rem 0.75rem;
+  padding: 0.6rem 0.9rem;
   margin: 0.25rem;
   cursor: pointer;
+  border-radius: 999px;
+  border: none;
+  background: #4a4e69;
+  color: white;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #22223b;
 }
 
 button:disabled {
-  opacity: 0.5;
+  background: #c9ada7;
   cursor: not-allowed;
+  opacity: 0.7;
 }
 
 input {
-  padding: 0.5rem;
-  margin-top: 0.5rem;
+  display: block;
+  padding: 0.7rem;
+  margin: 0.5rem 0 1rem;
+  width: 100%;
+  max-width: 320px;
+  border: 1px solid #c9ada7;
+  border-radius: 10px;
+}
+
+label {
+  font-weight: 600;
+  color: #4a4e69;
+}
+
+span {
+  display: inline-block;
+  margin: 0 0.75rem;
+  font-weight: 700;
+  color: #22223b;
+}
+
+strong {
+  color: #4a4e69;
 }
